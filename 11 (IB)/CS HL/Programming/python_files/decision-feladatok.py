@@ -22,7 +22,13 @@ def f4():
 def f5():
     x = int(input("Positive integer:"))
     assert x > 0
-    print("The number is" + (" not " if x < 20 or x > 30 else " ") + "between 20 and 30.")
+    print("The integer is" + (" not " if x < 20 or x > 30 else " ") + "between 20 and 30.")
+
+    # Alternative solution:
+    if x > 20 and x < 30:
+        print("The integer is between 20 and 30.")
+    else:
+        print("The integer is not between 20 and 30.")
 
 def f6():
     x = input("Positive integer less than 1000000:")
@@ -35,6 +41,12 @@ def f7():
     z = int(z)
     print(f"{max(x,y,z)} is the biggest")
 
+    # Alternative solution:
+    m = x
+    for i in [x,y,z]:
+        m = (m if i <= m else i)
+    print(f"{m} is the greatest number.")
+
 def f8():
     grade = 1
     l = [40, 55, 70, 85]
@@ -46,7 +58,6 @@ def f8():
             break
     print(grade)
 
-import math
 
 def f9():
     x,y,z = input("Three numbers in increasing order separated by spaces:").split(" ")
@@ -70,7 +81,7 @@ def f11():
     print(days[ordinal] if ordinal in days else "That is not a valid input.")
 
 def f12():
-    months31 = {3:"March", 5:"May", 7:"July", 8:"August", 10:"October", 12:"December"}
+    months31 = {1:"January", 3:"March", 5:"May", 7:"July", 8:"August", 10:"October", 12:"December"}
     ordinalMonth = int(input("Ordinal number of month:"))
     print(28 if ordinalMonth == 2 else (31 if ordinalMonth in months31 else 30))
 
@@ -103,18 +114,5 @@ def f15():
     print(("Valid date" if v else "Invalid date"))
 
 if __name__ == "__main__":
-    f1()
-    f2()
-    f3()
-    f4()
     f5()
-    f6()
     f7()
-    f8()
-    f9()
-    f10()
-    f11()
-    f12()
-    f13()
-    f14()
-    f15()

@@ -29,9 +29,11 @@ if (condition1 and condition2) and not condition3:
 
 - Example: Only people older than 18 can buy alcohol, so:
 ```py
-age = 15
+age = int(input("What is your age? "))
 if age >= 18:
     print("You can buy alcohol")
 else:
-    pr
+    print("You can't buy alcohol :(")
 ```
+- If we input any number less than 18 into this program, it will print that we can't buy alcohol
+- 

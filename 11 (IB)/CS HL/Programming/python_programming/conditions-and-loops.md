@@ -26,14 +26,12 @@ if (condition1 and condition2) and not condition3:
 ### Else and elif
 - the `else` keyword will run only when the other branches before it didn't run
 - the `elif` keyword will run when the `if` branch before it didn't, and also `its own conditions are true`
-
-- Example: Only people older than 18 can buy alcohol, so:
+- Example:
 ```py
 age = int(input("What is your age? "))
 if age >= 18:
-    print("You can buy alcohol")
+    print("You can vote")
 else:
-    print("You can't buy alcohol :(")
+    print("You can't vote")
 ```
-- If we input any number less than 18 into this program, it will print that we can't buy alcohol
-- 
+- If we input any number less than 18 into this program, it will print that we can't vote

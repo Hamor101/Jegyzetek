@@ -1,9 +1,7 @@
 def feladat1():
-    print([i for i in range(0,20,2)])
     for i in range(20):
         if i % 2 == 0:
             print(i)
-
 
 
 def feladat2():
@@ -68,5 +66,29 @@ def feladat9():
             print(j, end=" ")
         print("\n", end="")
 
-feladat9()
 
+def feladat10():
+    n = int(input("Number:"))
+    for i in range(n,0, -1):
+        print(str(i)*i, end="\n")
+
+def feladat11():
+    n = int(input("Number:"))
+    for i in range(n,0, -1):
+        print(chr(65+(n-i))*i)
+
+def feladat12():
+    minute = 0
+    hour = 0
+    for i in range(24):
+        for j in range(5):
+            minute += 15*i
+        hour += 1
+
+def feladat13():
+    days = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+    for i in range(1, len(days)+1):
+        for j in range(1,days[i-1]+1):
+            print(f"{int(i):02d}.{int(j):02d}")
+
+feladat13()

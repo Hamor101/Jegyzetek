@@ -1,4 +1,4 @@
-# Market failure
+# Market failures
 
 ## Allocative efficiency
 - When Social Surplus is maximized --> Market equilibrium

@@ -170,9 +170,8 @@ def feladat18():
     print(f"sum: {s}")
     print(f"Mean: {s/len(l)}")
 
-divs = []
 def feladat19a(f = False):
-    global divs
+    divs = []
     n = int(input("Number:"))
     for i in range(1, n):
         if n % i == 0:
@@ -193,5 +192,17 @@ def feladat20():
     else:
         print("Prime.")
 
+def feladat21():
+    d1 = feladat19a(True)
+    d2 = feladat19a(True)
+    gcd = 0
+    for div in d1:
+        if (div in d2) and (div > gcd):
+            gcd = div
+        else:
+            continue
+    return div
 
-feladat19a()
+
+
+print(feladat21())
